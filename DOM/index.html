@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion Store | Интернет-магазин</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🛍️ Fashion Store</h1>
+        <p class="header-subtitle">Стильная одежда и аксессуары</p>
+      </header>
+
+      <div class="content">
+        <div class="products-section">
+          <h2>🛒 Наши товары</h2>
+          <div id="products">
+            <div class="loading">
+              <i class="fas fa-spinner"></i>
+              <p>Загружаем товары...</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-section">
+          <h2>🛒 Корзина</h2>
+          <div id="cart-items" class="cart-items">
+            <div class="empty-cart">
+              <i class="fas fa-shopping-cart"></i>
+              <p>Ваша корзина пуста</p>
+            </div>
+          </div>
+
+          <div class="cart-total">
+            Итого: <span id="total-price">0</span> руб.
+          </div>
+
+          <div class="cart-buttons">
+            <button class="btn btn-primary" onclick="checkout()">
+              <i class="fas fa-credit-card"></i> Оформить заказ
+            </button>
+            <button class="btn btn-danger" onclick="clearCart()">
+              <i class="fas fa-trash"></i> Очистить корзину
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>© 2025 Fashion Store. Все права защищены</p>
+      </footer>
+    </div>
+
+    <div class="notification" id="notification">
+      <i class="fas fa-check-circle"></i> Товар добавлен в корзину!
+    </div>
+    <!--
+    <script src="Search.js"></script>
+    <script src="SearchTask.js"></script>
+    <script src="EventHandlers.js"></script>
+    <script src="EventHandlersTask.js"></script>
+    <script src="DynamicDOM.js"></script>
+    <script src="DynamicDOMTask.js"></script> 
+  --></body>
+</html>

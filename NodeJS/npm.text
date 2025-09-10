@@ -1,0 +1,11 @@
+npm init -y
+npm install lodash
+
+
+
+ "scripts": {
+    "start": "node main.js",
+    "npm": "node npm.js",
+    "users": "node users.js",
+    "test": "echo \"Тесты пока не настроены\" && exit 0"
+  }
